@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<script>
+function loading(){
+	alert("Welcome to my page!");
+}
+</script>
+</head>
+
+<body onload="loading()">
+
+<script>
+function numone(){
+	document.getElementById("para1").style.backgroundColor="blue";
+    document.getElementById("para3").style.backgroundColor="yellow";
+}
+function white(){
+	document.getElementById("para1").style.backgroundColor="white";
+    document.getElementById("para3").style.backgroundColor="white";
+}
+function numthree(){
+	alert("You double clicked the 2nd paragraph!");
+}
+function numfour(){
+	document.getElementById("para4").style.color="#0a64d1";
+    document.getElementById("cool").style.color="#d1b70a";
+}
+
+</script>
+
+<h1>The Coolest Title</h1>
+
+<p id="para1" onmouseout="white()" onmouseover="numone()">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse malesuada arcu diam, vel ultrices purus sodales et. Suspendisse consectetur dignissim quam, vel efficitur neque fringilla eget. Duis commodo condimentum dignissim. Cras tincidunt sodales ex eu lobortis. Donec bibendum malesuada augue sit amet mattis. In eget hendrerit ipsum. In et velit scelerisque, commodo turpis eu, mollis nunc. Nam nec neque lacinia, consectetur eros ut, pulvinar erat. Curabitur non dolor sed mi mollis tempus cursus nec ligula. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Nam pellentesque nibh in justo condimentum rutrum quis vel ligula. Proin molestie ligula ligula, sit amet dapibus diam ultricies id. Nunc fermentum leo metus. Nullam convallis varius lorem.</p>
+
+<p id="para2" ondblclick="numthree()">Phasellus et urna vitae nunc feugiat lobortis sed dignissim tortor. Integer urna neque, varius id libero sit amet, ullamcorper rutrum ligula. Vivamus id imperdiet risus. Fusce iaculis nibh in sapien euismod, eu congue leo sodales. Sed auctor tempus dignissim. Nam eleifend sit amet arcu ac tempus. Mauris volutpat tellus nec tellus vestibulum aliquet. Phasellus vel libero at nisl feugiat pretium id in lectus. Nunc a tellus a eros tempus commodo. Nulla facilisi.</p>
+
+<p id="para3">Nam tempus eget tellus ut dignissim. Quisque vitae placerat ante. Sed commodo nisi vitae orci aliquet tempus. Quisque malesuada tellus massa, a maximus ex interdum vitae. In malesuada dolor sit amet justo scelerisque feugiat. Morbi est felis, condimentum ultrices tortor sed, finibus tempor nisi. Aenean at imperdiet purus. Fusce accumsan eu nulla ut condimentum. Sed aliquet, justo et fermentum efficitur, dolor mi congue purus, eu mattis turpis dui vitae sem.</p>
+
+<p id="para4" onwheel="numfour()">Praesent ut eleifend turpis. Sed ac finibus metus, sed consequat ex. <strong id="cool"> ..Psssst roll ur mouse over here!!!!..</strong>. placerat tristique. Morbi tristique libero nec ullamcorper fringilla. Donec lacinia mi eu dolor malesuada, eu scelerisque lectus pharetra. Vivamus convallis mollis purus. Donec nec nulla sit amet dolor vulputate cursus. Cras eget est mauris. Aliquam erat volutpat. Cras in porttitor ligula. Nulla bibendum mi ac dapibus egestas. Phasellus consectetur nisi at felis suscipit, non tincidunt sem aliquet.
+</p>
+
+</body>
+</html>
